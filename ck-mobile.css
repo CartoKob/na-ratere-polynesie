@@ -1,0 +1,22 @@
+/* CartoKob — confort mobile Nā Rātere */
+@media(max-width:759px){
+.search-card{left:10px;right:10px;top:10px;padding:12px;max-width:none;border-radius:20px}
+.search-card h1{font-size:21px;margin:10px 0 8px}
+.brand-row strong{font-size:13px}.brand-row small{font-size:9px}
+.brand-row>button{width:36px;height:36px}
+.fields small{font-size:10px}
+.fields input{font-size:16px}
+.map-place-row button,.when-row button{min-height:40px;font-size:12px}
+.when-row input{height:40px}
+.locate-me{min-height:40px;font-size:12px}
+.primary{min-height:46px;font-size:15px}
+.quick button{font-size:12px;padding:10px 4px}
+.place-coverage{font-size:11px}
+.map-mode-switch button{min-height:36px;padding:0 12px;font-size:12px}
+.map-pick-hint{font-size:12px;padding:9px 13px;bottom:70px}
+.archipelago-switcher>div button{font-size:12px;padding:9px 8px}
+.bottom-nav{height:64px}.bottom-nav button{font-size:11px}
+footer{font-size:11px}
+.leaflet-container{touch-action:manipulation}
+.leaflet-control-attribution{font-size:9px!important}
+}
